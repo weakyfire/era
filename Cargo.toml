@@ -10,4 +10,5 @@ bevy = { version = "0.19.1", features = ["android-native-activity"] }
 crate-type = ["cdylib"]
 
 [package.metadata.android]
+min_sdk_version = 26
 build_targets = ["aarch64-linux-android"]
